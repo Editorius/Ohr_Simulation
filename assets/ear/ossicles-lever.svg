@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc">
+<title id="title">Von den Gehörknöchelchen zum aufrechten Hebelmodell</title><desc id="desc">Links schematische Anatomie mit Hammer am Trommelfell, Amboss und Steigbügel am ovalen Fenster. Rechts ein aufrechter einseitiger Ersatzhebel. Beide Kraftpfeile zeigen nach rechts. Der Eingang liegt weiter vom Drehpunkt entfernt als der Ausgang. Die Hebelarme haben das Verhältnis 1,3 zu 1.</desc>
+<defs><marker id="force" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#137d84"/></marker></defs>
+<rect width="1000" height="520" rx="16" fill="#f5f9fb"/>
+<g font-family="Arial,sans-serif" fill="#163b65" font-size="19">
+<text x="24" y="35" font-weight="bold">Anatomie · schematisch</text><text x="525" y="35" font-weight="bold">Vereinfachter Ersatzhebel</text>
+<path d="M500 55V480" stroke="#d7e3e9"/>
+<!-- Schematic lateral view: membrane, malleus, incus, stapes. -->
+<ellipse cx="138" cy="330" rx="34" ry="100" transform="rotate(-12 138 330)" fill="#eee0f1" stroke="#826989" stroke-width="3"/>
+<path d="M171 146C144 128 142 96 163 83C190 68 216 86 213 111C211 128 195 132 193 151L174 315Q170 345 159 354Q149 350 155 327L167 171Z" fill="#e3d1b9" stroke="#786d60" stroke-width="3"/>
+<path d="M210 106Q232 79 254 101L277 115Q286 126 273 133L252 131Q246 152 256 191L272 277Q277 292 293 291L302 302Q287 312 271 301Q256 289 250 273L225 171Q216 150 207 143Z" fill="#d5dee4" stroke="#627687" stroke-width="3"/>
+<path d="M296 298L331 272Q347 283 349 323L299 303 M300 300L348 322 M331 272L348 322" fill="#e6ebed" stroke="#627687" stroke-width="5" stroke-linejoin="round"/>
+<ellipse cx="352" cy="298" rx="8" ry="31" fill="#9ccdd0" stroke="#137d84" stroke-width="3"/>
+<path d="M367 249V268M367 329V351" stroke="#a3b7c1" stroke-width="10"/>
+<path d="M127 125H285" stroke="#526e7b" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="27" y="172" font-size="16">Drehachse</text><path d="M109 166L150 126" stroke="#526e7b" fill="none"/>
+<text x="112" y="66">Hammer</text><text x="288" y="81">Amboss</text><path d="M297 87L250 109" stroke="#627687"/>
+<text x="308" y="217">Steigbügel</text><path d="M338 226L330 272" stroke="#627687"/>
+<path d="M45 354H153" stroke="#137d84" stroke-width="4" marker-end="url(#force)"/><path d="M359 298H440" stroke="#137d84" stroke-width="4" marker-end="url(#force)"/>
+<text x="65" y="339" fill="#137d84" font-weight="bold">F₁</text><text x="400" y="282" fill="#137d84" font-weight="bold">F₂</text>
+<text x="35" y="458">Trommelfell</text><path d="M123 438L131 411" stroke="#826989"/>
+<text x="315" y="390" font-size="17">Ovales Fenster</text><path d="M363 370L355 333" stroke="#137d84"/>
+<!-- Upright one-sided ideal lever; perpendicular arms 260 and 200. -->
+<path d="M722 87L750 115L778 87Z" fill="#dae4e9" stroke="#163b65" stroke-width="2"/>
+<path d="M750 115V375" stroke="#163b65" stroke-width="9" stroke-linecap="round"/>
+<circle cx="750" cy="115" r="7" fill="white" stroke="#163b65" stroke-width="3"/>
+<text x="790" y="119" font-size="17">Drehpunkt</text>
+<g stroke="#6b8190" fill="none" stroke-width="2"><path d="M600 115H729 M600 375H729 M665 315H729" stroke-dasharray="4 5"/><path d="M610 115V375 M602 115H618 M602 375H618 M680 115V315 M672 115H688 M672 315H688"/></g>
+<rect x="589" y="232" width="43" height="29" fill="#f5f9fb"/><text x="610" y="254" text-anchor="middle">l₁</text>
+<rect x="660" y="202" width="40" height="29" fill="#f5f9fb"/><text x="680" y="224" text-anchor="middle">l₂</text>
+<circle cx="750" cy="315" r="6" fill="#137d84"/><circle cx="750" cy="375" r="6" fill="#a33caf"/>
+<path d="M756 315H905" stroke="#137d84" stroke-width="4" marker-end="url(#force)"/><path d="M635 375H740" stroke="#137d84" stroke-width="4" marker-end="url(#force)"/>
+<text x="786" y="289" fill="#137d84" font-weight="bold">F₂ = 1,3 · F₁</text><text x="663" y="358" fill="#137d84" font-weight="bold">F₁</text>
+<text x="787" y="345" font-size="16">zum Steigbügel</text><text x="624" y="412" font-size="16">vom Trommelfell</text>
+<text x="750" y="458" text-anchor="middle">l₁ : l₂ = 1,3 : 1</text>
+<text x="24" y="501" font-size="15" fill="#526e7b">Gleiche Übertragungsrichtung: vom Trommelfell zum ovalen Fenster · Formen und Bewegungen vereinfacht</text>
+</g></svg>

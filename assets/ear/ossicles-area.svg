@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="title desc">
+<title id="title">Flächentransformation vom Trommelfell zur Steigbügelfußplatte</title><desc id="desc">Zwei schematische Kreisflächen zeigen die wirksame Trommelfellfläche A1 von 55 Quadratmillimetern und die viel kleinere Steigbügelfußplatte A2 von 3,2 Quadratmillimetern im gleichen Flächenmaßstab. Kraft F1 wirkt auf die große Fläche, die übertragene Kraft F2 auf die kleine Fläche. Druck ist Kraft geteilt durch Fläche.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#137d84"/></marker></defs>
+<rect width="900" height="360" rx="16" fill="#f5f9fb"/>
+<g font-family="Arial,sans-serif" fill="#163b65" text-anchor="middle">
+<text x="250" y="40" font-size="21" font-weight="bold">Trommelfell</text><text x="650" y="40" font-size="21" font-weight="bold">Steigbügelfußplatte</text>
+<circle cx="250" cy="180" r="95" fill="#f0dff3" stroke="#a33caf" stroke-width="3"/>
+<circle cx="650" cy="180" r="22.92" fill="#cce9eb" stroke="#137d84" stroke-width="3"/>
+<path d="M250 105V177" stroke="#137d84" stroke-width="4" marker-end="url(#arrow)"/><path d="M650 105V177" stroke="#137d84" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="283" y="144" font-size="23" fill="#137d84">F₁</text><text x="683" y="144" font-size="23" fill="#137d84">F₂</text>
+<text x="250" y="310" font-size="22">A₁ ≈ 55 mm²</text><text x="650" y="310" font-size="22">A₂ ≈ 3,2 mm²</text>
+<text x="450" y="347" font-size="16" fill="#526e7b">Ersatzflächen im gleichen Flächenmaßstab · Formen vereinfacht</text>
+</g></svg>

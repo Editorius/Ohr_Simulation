@@ -33,6 +33,7 @@ http
           ".css": "text/css; charset=utf-8",
           ".md": "text/plain; charset=utf-8",
           ".png": "image/png",
+          ".svg": "image/svg+xml",
         }[path.extname(file)] || "application/octet-stream";
       res.writeHead(200, { "Content-Type": type, "Cache-Control": "no-store" });
       res.end(data);
