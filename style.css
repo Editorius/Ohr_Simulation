@@ -927,3 +927,23 @@ body[data-app-mode=discover] .model-note,body[data-app-mode=discover] #status{di
 .ear-canal-explanation{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .ear-canal h4{font-size:18px;margin:0 0 12px}
 @media(max-width:800px){.ear-canal-explanation{grid-template-columns:1fr;gap:12px}}
+
+/* Ossicles: qualitative teaching model with explicit forces and areas. */
+.ear-ossicles-detail>.ear-detail-grid{display:none}
+.ear-ossicles{line-height:1.65}
+.ear-ossicles h3{font-size:21px;margin:0 0 12px}
+.ear-ossicles h4{font-size:18px;margin:0 0 12px}
+.ossicles-intro{background:#f2f7fa;border:1px solid #dce5eb;border-radius:10px;padding:18px 20px;margin:20px 0}
+.ossicles-intro p:last-child{margin-bottom:0}
+.ossicles-step{border-top:1px solid #dce5eb;padding-top:22px;margin-top:24px}
+.ossicles-step figure{margin:16px 0}
+.ossicles-step img{display:block;width:100%;height:auto}
+.ossicles-step figcaption,.ossicles-model-info{font-size:12px;color:#526e7b;line-height:1.6}
+.ossicles-equations{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+.ossicles-equations>div{background:#f2f7fa;border-radius:10px;padding:14px;text-align:center;min-width:0}
+.ossicles-equations span{font-size:13px;color:#526e7b}
+.ear-ossicles math{font-size:1.3rem;margin:0;overflow:visible;padding:8px 0}
+.ossicles-formula{overflow-x:auto;padding:6px 0;margin:8px 0}
+.ossicles-result{background:#edf7f7;border:1px solid #cce4e5;border-radius:10px;padding:20px;margin-top:24px}
+.ossicles-model-info summary{cursor:pointer;font-size:14px;font-weight:600;color:#163b65}
+@media(max-width:600px){.ossicles-equations{grid-template-columns:1fr}.ossicles-result{padding:14px}.ear-ossicles math{font-size:1.05rem}}

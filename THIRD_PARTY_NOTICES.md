@@ -21,3 +21,6 @@ assets/ear/localization-horizontal.png und localization-vertical.png: vom Nutzer
 Inhaltliche Vorlage der schematisch adaptierten Gehörgangsresonanz (Quellenangabe vom Nutzer): B. Kollmeier u. a.: Medizinische Akustik und Audiologie: 21. Winterschule – Das periphere Hörorgan – Funktionsweise und Modellbildung. Version: 2009. https://d-nb.info/1019015241/04. Keine Übernahme der Messkurven.
 
 `assets/ear/outer.png`: Außenohransicht aus der bereitgestellten SchuBu-Vorlage mit KI-gestützter zusätzlicher Kolorierung des Trommelfells (violett), passend zur didaktischen Zuordnung der App.
+
+### Mittelohr-Mechanik
+`assets/ear/ossicles-lever.svg` und `ossicles-area.svg`: eigene schematische Unterrichtszeichnungen; keine Übernahme der bereitgestellten Fremdabbildungen. Modellwerte und Herleitung sind in MODEL.md und der aufklappbaren Quellenangabe dokumentiert.

@@ -166,3 +166,7 @@ Kurze fachlich relevante Historie. Die älteren Einträge sind aus lokalen Proje
 - Außenohransicht: Trommelfell zusätzlich violett hervorgehoben.
 
 - Gehörgang: Erklärung des Schalldruckfaktors 5,62 und Abgrenzung zum Lautheitsempfinden verständlicher formuliert.
+
+Gehörknöchelchen: erklärende Mechanik-Kachel mit Ersatzhebel, Flächenvergleich, MathML-Formeln und Rechenbeispiel zur Impedanzanpassung; Version 0.12.2. Rechenkern unverändert.
+
+- Gehörknöchelchen: schematische Anatomie neben aufrechtem Hebelmodell; Druckfaktor direkt aus Kraft und Fläche hergeleitet.

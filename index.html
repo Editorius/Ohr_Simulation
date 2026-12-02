@@ -4,23 +4,23 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Innenohr · Wanderwelle</title>
-    <link rel="stylesheet" href="style.css?v=0.12.1" />
-    <script defer src="numerics.js?v=0.12.1"></script>
-    <script defer src="cochlea-data.js?v=0.12.1"></script>
-    <script defer src="cochlea-model.js?v=0.12.1"></script>
-    <script defer src="solver-client.js?v=0.12.1"></script>
-    <script defer src="audio.js?v=0.12.1"></script>
-    <script defer src="response-view.js?v=0.12.1"></script>
-    <script defer src="fluid-geometry.js?v=0.12.1"></script>
-    <script defer src="fluid-view.js?v=0.12.1"></script>
-    <script defer src="cochlea-contour.js?v=0.12.1"></script>
-    <script defer src="learning-profiles.js?v=0.12.1"></script>
-    <script defer src="learning-model.js?v=0.12.1"></script>
-    <script defer src="learning-view.js?v=0.12.1"></script>
-    <script defer src="app.js?v=0.12.1"></script>
-    <script defer src="panel-layout.js?v=0.12.1"></script>
-    <script defer src="learning-tour.js?v=0.12.1"></script>
-    <script defer src="ear-discovery.js?v=0.12.1"></script>
+    <link rel="stylesheet" href="style.css?v=0.12.2" />
+    <script defer src="numerics.js?v=0.12.2"></script>
+    <script defer src="cochlea-data.js?v=0.12.2"></script>
+    <script defer src="cochlea-model.js?v=0.12.2"></script>
+    <script defer src="solver-client.js?v=0.12.2"></script>
+    <script defer src="audio.js?v=0.12.2"></script>
+    <script defer src="response-view.js?v=0.12.2"></script>
+    <script defer src="fluid-geometry.js?v=0.12.2"></script>
+    <script defer src="fluid-view.js?v=0.12.2"></script>
+    <script defer src="cochlea-contour.js?v=0.12.2"></script>
+    <script defer src="learning-profiles.js?v=0.12.2"></script>
+    <script defer src="learning-model.js?v=0.12.2"></script>
+    <script defer src="learning-view.js?v=0.12.2"></script>
+    <script defer src="app.js?v=0.12.2"></script>
+    <script defer src="panel-layout.js?v=0.12.2"></script>
+    <script defer src="learning-tour.js?v=0.12.2"></script>
+    <script defer src="ear-discovery.js?v=0.12.2"></script>
   </head>
   <body data-app-mode="discover">
     <header class="header">
@@ -31,7 +31,7 @@
           <p>Modell des menschlichen Ohrs</p>
         </div>
       </div>
-      <span class="version">Arbeitsstand 0.12.1</span>
+      <span class="version">Arbeitsstand 0.12.2</span>
     </header>
     <main class="workspace">
       <aside class="sidebar" aria-label="Einstellungen">
@@ -141,6 +141,34 @@
         <dialog id="ear-detail" class="ear-dialog" aria-labelledby="ear-detail-title">
           <div class="ear-dialog-heading"><div><p id="ear-detail-category" class="ear-eyebrow"></p><h2 id="ear-detail-title"></h2></div><button id="ear-detail-close" type="button" class="secondary" aria-label="Erklärung schließen">Schließen ×</button></div>
           <div class="ear-detail-grid"><div id="ear-detail-image" class="ear-art" aria-hidden="true"></div><div><p id="ear-detail-lead" class="ear-detail-lead"></p><p id="ear-detail-text"></p><p id="ear-detail-key" class="tour-key"></p><button id="ear-simulation" type="button" hidden>Innenohr-Simulation öffnen</button><p id="ear-detail-note" class="hint"></p></div></div>
+          <section id="ear-ossicles" class="ear-ossicles" aria-labelledby="ear-ossicles-title" hidden>
+            <h3 id="ear-ossicles-title">Vom Luftschall zur Bewegung der Innenohrflüssigkeit</h3>
+            <p>Hammer, Amboss und Steigbügel übertragen die Bewegung des Trommelfells auf das ovale Fenster. Dabei helfen zwei bekannte Zusammenhänge aus der Mechanik: <strong>das Hebelgesetz</strong> und <strong>Druck als Kraft pro Fläche</strong>.</p>
+            <div class="ossicles-intro"><h4>Warum braucht das Ohr diese Anpassung?</h4><p>Die Flüssigkeit im Innenohr besteht überwiegend aus Wasser. Ihr <strong>Schallwellenwiderstand</strong> ist viel größer als der von Luft. Das hängt unter anderem mit ihrer höheren Dichte zusammen; auch ihre elastischen Eigenschaften spielen eine Rolle. Bei einem direkten Übergang von Luft zu Flüssigkeit würde ein großer Teil der Schallenergie reflektiert und nur wenig Energie für die Bewegung im Innenohr übertragen.</p><p>Das Mittelohr erhöht den Druck am ovalen Fenster und verringert dabei die Bewegung. So verbessert es die Energieübertragung. Diese Anpassung heißt <strong>Impedanzanpassung</strong>.</p></div>
+            <section class="ossicles-step" aria-labelledby="ossicles-lever-title"><h4 id="ossicles-lever-title">1 · Hebelwirkung: größere Kraft am kürzeren Arm</h4>
+              <figure><img src="assets/ear/ossicles-lever.svg?v=2" width="1000" height="520" alt="Links schematische Anatomie von Trommelfell, Hammer, Amboss und Steigbügel. Rechts ein aufrechter Ersatzhebel: F1 und F2 zeigen nach rechts; l1 ist 1,3-mal so groß wie l2."><figcaption>Anatomie und Ersatzhebel zeigen dieselbe Übertragungsrichtung. Die Kraftpfeile stehen für eine Phase der Schwingung und wirken an verschiedenen Bauteilen. Gegenkräfte und Lagerkräfte sind nicht eingezeichnet. Formen und Drehachse sind schematisch dargestellt.</figcaption></figure>
+              <p>Hammer und Amboss wirken näherungsweise wie ein Hebel. Die Kraft <strong>F₁</strong> vom Trommelfell greift am längeren Hebelarm <strong>l₁</strong> an. Über den kürzeren Arm <strong>l₂</strong> wird die Kraft <strong>F₂</strong> zum Steigbügel übertragen. Die Hebelarme sind die senkrechten Abstände der Kraftlinien zum Drehpunkt.</p>
+              <div class="ossicles-equations"><div><span>Hebelgesetz · Beträge der Kräfte</span><div class="ossicles-formula"><math display="block" aria-label="F eins mal l eins gleich F zwei mal l zwei"><mrow><msub><mi>F</mi><mn>1</mn></msub><mo>·</mo><msub><mi>l</mi><mn>1</mn></msub><mo>=</mo><msub><mi>F</mi><mn>2</mn></msub><mo>·</mo><msub><mi>l</mi><mn>2</mn></msub></mrow></math></div></div><div><span>Kraft am Ausgang</span><div class="ossicles-formula"><math display="block" aria-label="F zwei gleich F eins mal l eins durch l zwei, ungefähr 1 Komma 3 mal F eins"><mrow><msub><mi>F</mi><mn>2</mn></msub><mo>=</mo><msub><mi>F</mi><mn>1</mn></msub><mo>·</mo><mfrac><msub><mi>l</mi><mn>1</mn></msub><msub><mi>l</mi><mn>2</mn></msub></mfrac><mo>≈</mo><mn>1,3</mn><mo>·</mo><msub><mi>F</mi><mn>1</mn></msub></mrow></math></div></div></div>
+              <p>Wir verwenden das angenäherte Hebelverhältnis <strong>l₁ : l₂ = 1,3 : 1</strong>. Damit ist F₂ etwa 1,3-mal so groß wie F₁. Die tatsächlichen Hebelarme sind keine unveränderlichen anatomischen Längen; entscheidend ist hier ihr Verhältnis.</p>
+            </section>
+            <section class="ossicles-step" aria-labelledby="ossicles-area-title"><h4 id="ossicles-area-title">2 · Flächentransformation: Kraft auf eine kleinere Fläche</h4>
+              <figure><img src="assets/ear/ossicles-area.svg" width="900" height="360" alt="Vergleich der wirksamen Flächen: Trommelfell circa 55 Quadratmillimeter, Steigbügelfußplatte circa 3,2 Quadratmillimeter. Die kleinere Fläche erhöht bei gleicher Kraft den Druck."></figure>
+              <p>Das Trommelfell nimmt die Druckschwankungen über die wirksame Fläche <strong>A₁ ≈ 55 mm²</strong> auf. Die Steigbügelfußplatte gibt die Kraft über die viel kleinere Fläche <strong>A₂ ≈ 3,2 mm²</strong> an die Flüssigkeit weiter. Für die gleiche Kraft gilt: <strong>Je kleiner die Fläche, desto größer der Druck.</strong></p>
+              <div class="ossicles-equations"><div><span>Am Trommelfell</span><div class="ossicles-formula"><math display="block" aria-label="p eins gleich F eins durch A eins"><mrow><msub><mi>p</mi><mn>1</mn></msub><mo>=</mo><mfrac><msub><mi>F</mi><mn>1</mn></msub><msub><mi>A</mi><mn>1</mn></msub></mfrac></mrow></math></div></div><div><span>An der Steigbügelfußplatte</span><div class="ossicles-formula"><math display="block" aria-label="p zwei gleich F zwei durch A zwei"><mrow><msub><mi>p</mi><mn>2</mn></msub><mo>=</mo><mfrac><msub><mi>F</mi><mn>2</mn></msub><msub><mi>A</mi><mn>2</mn></msub></mfrac></mrow></math></div></div></div>
+              <p>Allein das Flächenverhältnis beträgt etwa <strong>55 / 3,2 ≈ 17,2</strong>. Es erhöht den Druck, nicht zusätzlich die Kraft. Die Krafterhöhung stammt in diesem Modell aus der Hebelwirkung.</p>
+            </section>
+            <section class="ossicles-result" aria-labelledby="ossicles-result-title"><h4 id="ossicles-result-title">Zusammen ergibt sich ein Druckfaktor von etwa 22</h4>
+              <p>Mit <strong>Druck = Kraft / Fläche</strong> und F₂ ≈ 1,3 · F₁ folgt:</p>
+              <div class="ossicles-formula"><math display="block" aria-label="Druckfaktor: F2 durch A2 geteilt durch F1 durch A1. Einsetzen von F2 ergibt F1 mal 1,3 durch F1 mal A1 durch A2."><mrow><mfrac><msub><mi>p</mi><mn>2</mn></msub><msub><mi>p</mi><mn>1</mn></msub></mfrac><mo>=</mo><mfrac><msub><mi>F</mi><mn>2</mn></msub><msub><mi>A</mi><mn>2</mn></msub></mfrac><mo>:</mo><mfrac><msub><mi>F</mi><mn>1</mn></msub><msub><mi>A</mi><mn>1</mn></msub></mfrac><mo>≈</mo><mfrac><mrow><msub><mi>F</mi><mn>1</mn></msub><mo>·</mo><mn>1,3</mn></mrow><msub><mi>F</mi><mn>1</mn></msub></mfrac><mo>·</mo><mfrac><msub><mi>A</mi><mn>1</mn></msub><msub><mi>A</mi><mn>2</mn></msub></mfrac></mrow></math></div>
+              <p>F₁ kürzt sich heraus: <strong>Kraftfaktor 1,3 · Flächenfaktor etwa 17,2</strong>.</p>
+              <div class="ossicles-formula"><math display="block" aria-label="1 Komma 3 mal 55 durch 3 Komma 2 ist ungefähr 22 Komma 3"><mrow><mn>1,3</mn><mo>·</mo><mfrac><mn>55</mn><mn>3,2</mn></mfrac><mo>≈</mo><mn>22,3</mn></mrow></math></div>
+              <p><strong>Die Amplitude des Schalldrucks wird im idealisierten Modell etwa auf das 22,3-Fache verstärkt.</strong> Für den Endwert wird das ungerundete Flächenverhältnis verwendet.</p>
+              <p><strong>Rechenbeispiel:</strong> Bei einer Schalldruckamplitude p₁ = 1 Pa am Trommelfell ergibt sich F₁ = p₁ · A₁ = 55 µN. Der Hebel überträgt F₂ ≈ 71,5 µN. Auf der kleinen Fußplatte entspricht das p₂ ≈ 22,3 Pa. Dabei gilt: 1 mm² = 10⁻⁶ m².</p>
+              <p>p₁ und p₂ stehen hier für die <strong>Amplituden der Druckschwankungen</strong>, nicht für den Luftdruck der Umgebung. Der Druckfaktor ist auch kein Faktor der empfundenen Lautstärke.</p>
+            </section>
+            <p class="tour-key">Mehr Kraft bedeutet beim idealen Hebel weniger Weg: F₁ · s₁ = F₂ · s₂. Das Mittelohr erzeugt keine zusätzliche Energie – es passt die Übertragung von Luft auf Flüssigkeit an.</p>
+            <details class="ossicles-model-info"><summary>Modellgrenzen und Quellen</summary><p>Ideales, verlustfreies Hebelmodell für kleine Auslenkungen. Wirksame Flächen und Hebelverhältnis sind Näherungswerte. Im echten Ohr hängt die Übertragung von der Frequenz und der Bewegung der Membranen und Knöchelchen ab; der Faktor 22,3 gilt daher nicht über das gesamte Hörspektrum. Das Beispiel wird nicht als neue Berechnung in den Cochlea-Rechenkern eingespeist.</p><p>Eigene schematische Zeichnungen. Fachliche Grundlage: <a href="https://earlet.biomed.mcgill.ca/~funnell/AudiLab/theses/mikhael_2005_thesis.pdf" target="_blank" rel="noopener noreferrer">Mikhael (2005), Kapitel 3: Mechanics of the Middle-Ear</a>; <a href="https://usaarl.health.mil/assets/docs/hmds/Section-16-Chapter-9-Auditory-Function.pdf" target="_blank" rel="noopener noreferrer">Auditory Function, Hebelgesetz und Hebelverhältnis, S. 314</a>.</p></details>
+          </section>
           <section id="ear-canal" class="ear-canal" aria-labelledby="ear-canal-title" hidden>
             <h3 id="ear-canal-title">Schall weiterleiten und Frequenzen hervorheben</h3>
             <p>Der äußere Gehörgang verbindet die Ohrmuschel mit dem Trommelfell. Die Luft in diesem leicht gekrümmten Gang kann schwingen: Bei bestimmten Frequenzen entsteht am Trommelfell ein besonders hoher Schalldruck.</p>
